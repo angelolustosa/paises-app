@@ -30,7 +30,7 @@ export default function App() {
             justifyContent: "center", // 👈 centraliza quando tem poucos
           }}
         >
-          {filtered.map((country) => (
+          {countries.map((country) => (
             <div
               key={country.cca3}
               style={{

@@ -3,7 +3,7 @@ import { Card, Image, Text, Group } from "@mantine/core";
 import { useNavigate } from "react-router-dom";
 import FavoriteButton from "./FavoriteButton";
 
-export default function CountryCard({ country, isFav, toggleFav }) {
+export default function CountryCard({ country }) {
     const nav = useNavigate();
 
     const getFlag = (country) => {
@@ -41,7 +41,6 @@ export default function CountryCard({ country, isFav, toggleFav }) {
                     </Text>
 
                     <FavoriteButton
-                        active={isFav}
                         onClick={() => toggleFav(country)}
                     />
                 </Group>
