@@ -35,7 +35,7 @@ export default function CountryCard({ country, isFav, toggleFav }) {
             </div>
 
             <div>
-                <Group justify="space-between" mt="sm">
+                {/* <Group justify="space-between" mt="sm">
                     <Text fw={600} lineClamp={1}>
                         {country.name.common}
                     </Text>
@@ -44,6 +44,11 @@ export default function CountryCard({ country, isFav, toggleFav }) {
                         active={isFav}
                         onClick={() => toggleFav(country)}
                     />
+                </Group> */}
+
+                <Group justify="space-between" mt="sm">
+                    <Text fw={600}>{country.name.common}</Text>
+                    <FavoriteButton active={isFav} onClick={() => toggleFav(country)} />
                 </Group>
 
                 <Text size="sm" c="dimmed">
