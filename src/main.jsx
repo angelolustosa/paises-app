@@ -4,11 +4,17 @@ import './index.css'
 import App from './App.jsx'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import '@mantine/core/styles.css';
+import { Produtos } from './pages/Produtos.jsx'
+import 'bootstrap/dist/css/bootstrap.min.css'
 
 const router = createBrowserRouter([
   {
     path: '/',
     element: <App />
+  },
+  {
+    path: '/produtos',
+    element: <Produtos />
   }
 ])
     
